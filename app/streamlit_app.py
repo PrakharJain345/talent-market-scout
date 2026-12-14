@@ -1,5 +1,6 @@
 """Streamlit UI for the Talent Market Scout Agent with HITL pause/resume."""
 
+import os
 import sys
 import uuid
 from pathlib import Path
@@ -11,6 +12,14 @@ from langgraph.types import Command
 _SRC_DIR = Path(__file__).resolve().parents[1] / "src"
 if str(_SRC_DIR) not in sys.path:
     sys.path.insert(0, str(_SRC_DIR))
+
+# Bridge Streamlit Community Cloud Secrets into os.environ for pydantic-settings and SDKs.
+try:
+    for _key, _val in st.secrets.items():
+        if isinstance(_val, (str, int, float, bool)):
+            os.environ.setdefault(_key, str(_val))
+except FileNotFoundError:
+    pass
 
 from scout.graph import build_graph
 
