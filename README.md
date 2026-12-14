@@ -1,5 +1,7 @@
 # Talent Market Scout Agent
 
+**Live App:** https://talent-market-scout-cs.streamlit.app/
+
 An evidence-backed hiring market scout built with **Python**, **LangGraph**, **LangChain**, **Google Gemini**, and the **Adzuna Jobs API**.
 
 Given a hiring request (e.g. `"Data Analyst, Bangalore"` or `"Engineer, Texas"`), the agent checks if the request is clear, pauses for clarification if needed, fetches and deduplicates real job postings, analyses them in parallel batches, computes all market numbers in Python, and produces a structured JSON + Markdown brief.
