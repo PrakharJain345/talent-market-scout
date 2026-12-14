@@ -1,0 +1,55 @@
+{
+  "summary": "The talent market for Software Engineer in Austin is supported by 65 relevant postings analysed from a total of 100 fetched. Visa and Oracle lead employer hiring volumes, with a disclosed salary median of USD 173,350 across 32 salary-disclosed postings.",
+  "insights": [
+    {
+      "statement": "Visa is the top hiring employer with 23 postings out of 65 relevant postings.",
+      "confidence": "High",
+      "postings_count": 65
+    },
+    {
+      "statement": "Salary data is disclosed in 49.2 percent of relevant postings, totalling 32 postings with a median salary of USD 173,350.",
+      "confidence": "High",
+      "postings_count": 32
+    },
+    {
+      "statement": "Java is the most frequently requested skill appearing in 7.7 percent of relevant postings.",
+      "confidence": "High",
+      "postings_count": 65
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Software Engineer",
+    "salary_band": "USD 142,750 - USD 189,250",
+    "top_skills": [
+      "Java",
+      "AWS",
+      "SQL",
+      ".NET",
+      "Android",
+      "HTML",
+      "Python",
+      "React",
+      "Terraform",
+      "XML"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "This rating serves as a demand-side proxy reflecting active market volume and employer competition."
+  },
+  "run_notes": {
+    "questions_asked": [
+      "What specific type of engineer are you looking for (e.g., Software, Mechanical, Civil)?",
+      "Which city or region in Texas would you like to search in?"
+    ],
+    "answers_given": [
+      "Software Engineer",
+      "Austin"
+    ],
+    "postings_fetched": 100,
+    "postings_analysed": 65,
+    "retries_used": 0,
+    "assumptions": [],
+    "errors": []
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "summary": "The talent market for Data Analyst roles in Bangalore shows moderate activity with 19 relevant postings analysed out of 100 fetched. A significant 78.9% of these positions were posted in the last 7 days, indicating fast-moving recruitment trends. However, salary transparency remains low at only 10.5%.",
+  "insights": [
+    {
+      "statement": "Out of 19 relevant postings, 78.9% were posted in the last 7 days, indicating very recent hiring momentum.",
+      "confidence": "Medium",
+      "postings_count": 15
+    },
+    {
+      "statement": "Salary data is disclosed in only 10.5% of the relevant postings, limiting broad compensation visibility.",
+      "confidence": "Low",
+      "postings_count": 2
+    },
+    {
+      "statement": "SQL is the top mentioned skill, appearing in 15.8% of the relevant postings.",
+      "confidence": "Medium",
+      "postings_count": 3
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Data Analyst",
+    "salary_band": "INR 1575000.0 - 1825000.0",
+    "top_skills": [
+      "SQL",
+      "Python",
+      "Power BI",
+      "PySpark",
+      "SAS",
+      "Salesforce"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "This is a demand-side proxy reflecting market activity based on job postings volume and recent listing frequency without candidate-supply data."
+  },
+  "run_notes": {
+    "questions_asked": [],
+    "answers_given": [],
+    "postings_fetched": 100,
+    "postings_analysed": 19,
+    "retries_used": 0,
+    "assumptions": [],
+    "errors": []
+  }
+}
