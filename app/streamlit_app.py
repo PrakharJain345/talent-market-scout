@@ -16,9 +16,9 @@ if str(_SRC_DIR) not in sys.path:
 # Bridge Streamlit Community Cloud Secrets into os.environ for pydantic-settings and SDKs.
 try:
     for _key, _val in st.secrets.items():
-        if isinstance(_val, (str, int, float, bool)):
-            os.environ.setdefault(_key, str(_val))
-except FileNotFoundError:
+        if isinstance(_val, (str, int, float, bool)) and str(_val).strip():
+            os.environ[_key] = str(_val)
+except (FileNotFoundError, KeyError, RuntimeError):
     pass
 
 from scout.graph import build_graph
@@ -34,6 +34,14 @@ def get_compiled_graph():
 st.set_page_config(page_title="Talent Market Scout", layout="centered")
 st.title("Talent Market Scout Agent")
 st.caption("Evidence-backed hiring market brief powered by LangGraph, Gemini, and Adzuna.")
+
+if not (os.environ.get("GOOGLE_API_KEY") or os.environ.get("GEMINI_API_KEY")):
+    st.error(
+        "Missing `GOOGLE_API_KEY` in environment or Streamlit Cloud Secrets. "
+        "Add `GOOGLE_API_KEY`, `ADZUNA_APP_ID`, and `ADZUNA_APP_KEY` in "
+        "Manage app -> Settings -> Secrets, then reboot the app."
+    )
+    st.stop()
 
 if "thread_id" not in st.session_state:
     st.session_state.thread_id = None
